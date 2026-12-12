@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Glowing Hexagon Shield -->
+    <path
+        android:fillColor="#00F5D4"
+        android:pathData="M54,18 L84,35 L84,73 L54,90 L24,73 L24,35 Z" />
+    <path
+        android:fillColor="#0A1324"
+        android:pathData="M54,23 L79,38 L79,70 L54,85 L29,70 L29,38 Z" />
+    <!-- Isometric Minecraft Cube + Stylized M -->
+    <path
+        android:fillColor="#00F5D4"
+        android:pathData="M54,32 L72,42 L54,52 L36,42 Z" />
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M36,44 L53,54 L53,74 L36,64 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M72,44 L55,54 L55,74 L72,64 Z" />
+    <!-- Bold M Emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,47 L46,47 L54,57 L62,47 L67,47 L67,67 L62,67 L62,55 L54,64 L46,55 L46,67 L41,67 Z" />
+</vector>
