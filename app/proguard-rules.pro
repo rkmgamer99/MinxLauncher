@@ -1,0 +1,4 @@
+-keep class com.rustmc.launcher.RustBridge { *; }
+-keepclassmembers class com.rustmc.launcher.RustBridge { *; }
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
