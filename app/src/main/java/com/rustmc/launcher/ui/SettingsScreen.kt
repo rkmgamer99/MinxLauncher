@@ -253,4 +253,35 @@ fun SettingCard(title: String, content: @Composable ColumnScope.() -> Unit) {
     Surface(
         color = Color(0xFF151C2E),
         shape = RoundedCornerShape(12.dp),
-        border = BorderStroke(1.dp,
+        border = BorderStroke(width = 1.dp, color = Color(0xFF232E47)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(title, color = Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+            content()
+        }
+    }
+}
+
+@Composable
+fun SettingSwitchRow(title: String, checked: Boolean, onCheckedChange: (Boolean) -> Unit) {
+    Surface(
+        color = Color(0xFF151C2E),
+        shape = RoundedCornerShape(12.dp),
+        border = BorderStroke(width = 1.dp, color = Color(0xFF232E47)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(title, color = Color.White, fontSize = 13.sp, modifier = Modifier.weight(1f))
+            Switch(
+                checked = checked,
+                onCheckedChange = onCheckedChange,
+                colors = SwitchDefaults.colors(checkedThumbColor = Color(0xFF071019), checkedTrackColor = Color(0xFF00F5D4))
+            )
+        }
+    }
+}
